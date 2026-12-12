@@ -3,7 +3,7 @@
 Aplikasi web berbasis **Laravel** untuk mengelola jadwal seminar dan webinar (online maupun offline), pendaftaran peserta dengan validasi kuota dan jadwal, pencatatan metode/status pembayaran, presensi peserta, serta penerbitan e-sertifikat PDF otomatis.
 
 ## Penjelasan Singkat Aplikasi
-Aplikasi ini dirancang untuk mempermudah penyelenggaraan seminar atau webinar secara terpusat—mulai dari publikasi jadwal acara, pengelolaan kuota dan biaya tiket, pencatatan pendaftaran peserta, rekap kehadiran oleh panitia/admin, hingga pembuatan e-sertifikat PDF bagi peserta yang dinyatakan hadir.
+Aplikasi ini dirancang untuk mempermudah penyelenggaraan seminar atau webinar secara terpusat mulai dari publikasi jadwal acara, pengelolaan kuota dan biaya tiket, pencatatan pendaftaran peserta, rekap kehadiran oleh panitia/admin, hingga pembuatan e-sertifikat PDF bagi peserta yang dinyatakan hadir.
 
 ## Fitur Utama
 - **Manajemen Seminar & Webinar (`Admin` & `Panitia`):** Tambah, ubah, dan hapus data acara (judul, deskripsi, pemateri, tanggal, tipe acara `online`/`offline`, lokasi atau link meeting, kuota peserta, dan harga).
@@ -25,15 +25,14 @@ Aplikasi ini dirancang untuk mempermudah penyelenggaraan seminar atau webinar se
 ## Teknologi
 - **Framework Backend:** Laravel (PHP)
 - **Database:** MySQL / MariaDB
-- **Frontend & Tampilan:** Blade Template, HTML, CSS (Bootstrap / Tailwind sesuai view yang digunakan)
+- **Frontend & Tampilan:** Blade Template, HTML, CSS, Bootstrap
 - **PDF Generator:** DomPDF (`barryvdh/laravel-dompdf`)
 
 ## Kebutuhan Sistem
-- **PHP** (sesuai versi proyek Laravel, disarankan PHP 8.2+)
-- **Composer**
-- **MySQL / MariaDB** (misalnya melalui Laragon atau XAMPP)
+- **PHP** 8.2+
+- **Composer** barryvdh/laravel-dompdf
+- **MySQL / MariaDB** Laragon
 - **Ekstensi PHP umum Laravel** (`pdo_mysql`, `mbstring`, `openssl`, `tokenizer`, `xml`, `ctype`, `json`, serta `gd`/`dom` untuk kebutuhan PDF)
-- **Node.js & NPM** (opsional, jika diperlukan untuk compile aset frontend)
 
 ## Instalasi
 1. Masuk ke folder proyek:
